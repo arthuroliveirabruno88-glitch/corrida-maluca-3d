@@ -4,9 +4,10 @@ Um jogo 3D original em estilo desenho animado clássico (cel-shaded com contorno
 
 ## Jogar e Baixar
 
-- **Jogar direto no navegador (GitHub Pages):** https://arthuroliveirabruno88-glitch.github.io/corrida-maluca-3d/
-- **Baixar o jogo (.html — 100% offline):** https://github.com/arthuroliveirabruno88-glitch/corrida-maluca-3d/releases/download/v1.0.0/corrida-maluca-3d.html
-- **Baixar pacote (.zip com HTML + README):** https://github.com/arthuroliveirabruno88-glitch/corrida-maluca-3d/releases/download/v1.0.0/corrida-maluca-3d.zip
+- **Jogar online no navegador (PC ou celular):** https://arthuroliveirabruno88-glitch.github.io/corrida-maluca-3d/
+- **Baixar o pacote `.zip` (HTML + README, 1 clique):** https://github.com/arthuroliveirabruno88-glitch/corrida-maluca-3d/raw/main/corrida-maluca-3d.zip
+- **Baixar o arquivo `.html` direto:** https://github.com/arthuroliveirabruno88-glitch/corrida-maluca-3d/raw/main/corrida-maluca-3d.html
+  *(Dica: dentro do próprio jogo online também existe o botão **⬇ Baixar Jogo (.html)** para salvar direto no seu aparelho!)*
 
 ## Controles
 
